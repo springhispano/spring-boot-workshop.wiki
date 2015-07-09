@@ -34,6 +34,7 @@ Dados los lugares otorgados para la cede, los lugares a repartir son **7**.
 
 Los asistentes deben cumplir los siguientes requisitos:
 
+* **Comprometerse a asistir y completar los tiempos definidos del taller**
 * Tener una computadora portátil con las siguientes herramientas instaladas
   * Java 8 (JDK)
   * GVM (http://gvmtool.net)
@@ -41,7 +42,6 @@ Los asistentes deben cumplir los siguientes requisitos:
   * Lazybones (se recomienda instalarlo con GVM)
 * Saber programar en Java
 * Saber desarrollar aplicaciones web en Java
-* **Comprometerse a asistir y completar los tiempos definidos del taller**
 
 ## ¿Como obtener un lugar para el taller?
 
