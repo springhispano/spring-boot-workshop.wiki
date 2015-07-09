@@ -22,6 +22,10 @@ En la página oficial de registro en [EventBrite](https://www.eventbrite.com/e/t
 
 El taller esta pensado para 10 personas, el cupo es limitado a solo 10 lugares.
 
+### Espacios reservados para la sede
+
+Hemos reservado 3 espacios para la sede, lo consideramos justo por el espacio gratis que nos otorgaron.
+
 ## Requisitos
 
 Los asistentes deben cumplir los siguientes requisitos:
