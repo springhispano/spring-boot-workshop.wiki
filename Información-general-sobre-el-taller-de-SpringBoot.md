@@ -43,4 +43,4 @@ Los asistentes deben cumplir los siguientes requisitos:
   * Email
 3. En el issue que abran, deben explicar las razones por las cuales van a asistir al taller.
 4. Un comite (por definir), votará en su issue por aquellos desarrolladores que los hayan convencido de sus razones.
-5. Los 10 issues que más votos reciban, obtendrán un lugar en el taller. El 25 de julio de 2015 se publicará la lista de los asistentes al taller.
+5. Los 10 issues que más votos reciban por parte del comite, obtendrán un lugar en el taller. El 25 de julio de 2015 se publicará la lista de los asistentes al taller.
