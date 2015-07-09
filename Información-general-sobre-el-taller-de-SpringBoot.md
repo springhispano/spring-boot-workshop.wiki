@@ -77,7 +77,7 @@ El comité esta formado por:
 * Domingo Suarez Torres [domix](http://twitter.com/domix)
 * Isaac Ruiz Guerra [rugi](http://twitter.com/rugi)
 * Jose Juan Reyes [neodevelop](http://twitter.com/neodevelop)
-* Rafel Gutierrez [abaddon_gtz](http://twitter.com/abaddon_gtz)
+* Rafael Gutierrez [abaddon_gtz](http://twitter.com/abaddon_gtz)
 * Sergio Martinez [superserch](http://twitter.com/superserch)
 
 ### Votos del comité
