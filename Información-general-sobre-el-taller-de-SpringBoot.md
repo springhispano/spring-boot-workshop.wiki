@@ -82,7 +82,7 @@ El comité esta formado por:
 
 ### Votos del comité
 
-El comité empezará a votar a partir del primer segundo del 18 de julio de 2015 y dejara de votar el último minuto del 24 de julio de 2015. Voto emitidos fuera de el rango definido anterior, serán descartado.
+El comité podrá empezar a votar a partir del primer segundo del 18 de julio de 2015 y deberá dejar de votar al último segundo del 24 de julio de 2015. Voto emitidos fuera del rango definido anterior, serán descartados.
 
 Cada miembro del comité puede emitir solo 7 votos (cantidad de lugares disponibles)
 
