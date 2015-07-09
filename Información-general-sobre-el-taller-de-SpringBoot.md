@@ -45,10 +45,45 @@ Los asistentes deben cumplir los siguientes requisitos:
 
 ## ¿Como obtener un lugar para el taller?
 
-1. Los desarrolladores interesados, deben levantar un issue [en este repositorio de GitHub](https://github.com/springhispano/spring-boot-workshop/issues/new) antes del 18 de julio de 2015.
+1. Los desarrolladores interesados, deben levantar un issue [en este repositorio de GitHub](https://github.com/springhispano/spring-boot-workshop/issues/new) antes del 18 de julio de 2015. Los issues que se levanten después del primer segundo del 18 de julio de 2015, serán descartados.
 2. Deben tener en su perfil de GitHub, sus datos completos de contacto
   * Nombre real
   * Email
 3. En el issue que abran, deben explicar las razones por las cuales van a asistir al taller.
-4. Un comite (por definir), votará en su issue por aquellos desarrolladores que los hayan convencido de sus razones.
-5. Los 7 issues que más votos reciban por parte del comite, obtendrán un lugar en el taller. El 25 de julio de 2015 se publicará la lista de los asistentes al taller.
+4. Un comité (ver más abajo), votará en su issue por aquellos desarrolladores que los hayan convencido de sus razones.
+5. Los 7 issues que más votos reciban por parte del comité, obtendrán un lugar en el taller. El 25 de julio de 2015 se publicará la lista de los asistentes al taller.
+
+## El comité
+
+El comité es un grupo de miembros de las distintas comunidades de Java en el DF como (JavaMexico, JaverosMX, Grails.org.mx y SpringHispano)
+
+Este comité tiene como responsabilidad leer, analizar, preguntar (si fuera necesario al aspirante) y votar por los issues que a su juicio sean valiosos.
+
+### Criterios a considerar
+
+El comité debe evaluar las siguientes cosas:
+
+* Compromiso del aspirante a asistir al taller (El aspirante debe comunicar su grado de compromiso)
+* Razones del aspirante para tomar el taller.
+* Futuras acciones en beneficio de la para la comunidad una vez terminado el taller.
+
+### Miembros del comité
+
+El comité esta formado por:
+
+* Domingo Suarez Torres [domix](http://twitter.com/domix)
+* Isaac Ruiz Guerra [rugi](http://twitter.com/rugi)
+* Jose Juan Reyes [neodevelop](http://twitter.com/neodevelop)
+* Sergio Martinez [superserch](http://twitter.com/superserch)
+
+### Votos del comité
+
+Cada miembro del comité puede emitir solo 7 votos (cantidad de lugares disponibles)
+
+### Empate
+
+En caso de empate, se considerará la fecha mas reciente del issue para determinar al ganador.
+
+### Controversias
+
+En caso de controversias, el comité será el encargado decidir como resolverlas.
