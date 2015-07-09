@@ -4,9 +4,9 @@ Durante mucho tiempo en [SpringHispano](http://springhispano.org) hemos promovid
 
 ## Duración
 
-El taller esta pensado para ser impartido en 2 clases, cada una de 4 horas de duración.
+El taller esta pensado para ser impartido en **2 clases**, cada una de 4 horas de duración.
 
-## Fecha
+## Fechas
 
 La clase 1 del taller se realizará el 1º de Agosto de 2015 de las 10:00am a 14:00pm. **Aún no se define la fecha, hora y lugar de la clase 2**.
 
