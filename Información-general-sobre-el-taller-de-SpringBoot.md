@@ -28,7 +28,7 @@ Hemos reservado 3 espacios para la sede, lo consideramos justo por el espacio gr
 
 ### Lugares disponibles para la comunidad
 
-Dados los lugares otorgados para la cede, los lugares a repetir son **7**.
+Dados los lugares otorgados para la cede, los lugares a repartir son **7**.
 
 ## Requisitos
 
