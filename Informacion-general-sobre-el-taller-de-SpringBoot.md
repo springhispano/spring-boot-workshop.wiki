@@ -1,0 +1,46 @@
+# Sobre el taller de Spring Boot
+
+Durante mucho tiempo en [SpringHispano](http://springhispano.org) hemos promovido `Spring Framework` y parte de su ecosistema. `Spring Boot` es parte de la evolución de `Spring` y vale la pena que la gente lo conozca. Por ello decidimos hacer un taller **gratuito** en la **Ciudad de México** para los desarrolladores interesados y comprometidos a tomarlo.
+
+## Duración
+
+El taller esta pensado para ser impartido en 2 clases, cada una de 4 horas de duración.
+
+## Fecha
+
+La clase 1 del taller se realizará el 1º de Agosto de 2015 de las 10:00am a 14:00pm. **Aún no se define la fecha, hora y lugar de la clase 2**.
+
+## Lugar
+
+Las oficinas de **New Vision Telecomunicaciones** serán la sede para la clase 1, la dirección es: 
+
+> Hegel 207, Col. Polanco
+
+En la página oficial de registro en [EventBrite](https://www.eventbrite.com/e/taller-de-springboot-clase-1-tickets-17686176831) se encuentra todo el detalle de la ubicación y estará actualizada siempre (este wiki page puede ser obsoleto si hay cambios).
+
+## Asistentes
+
+El taller esta pensado para 10 personas, el cupo es limitado a solo 10 lugares.
+
+## Requisitos
+
+Los asistentes deben cumplir los siguientes requisitos:
+
+* Tener una computadora portátil con las siguientes herramientas instaladas
+  * Java 8 (JDK)
+  * GVM (http://gvmtool.net)
+  * Gradle 2.4 (se recomienda instalarlo con GVM)
+  * Lazybones (se recomienda instalarlo con GVM)
+* Saber programar en Java
+* Saber desarrollar aplicaciones web en Java
+* **Comprometerse a asistir y completar los tiempos definidos del taller**
+
+## ¿Como obtener un lugar para el taller?
+
+1. Los desarrolladores interesados, deben levantar un issue [en este repositorio de GitHub](https://github.com/springhispano/spring-boot-workshop/issues/new) antes del 18 de julio de 2015.
+2. Deben tener en su perfil de GitHub, sus datos completos de contacto
+  * Nombre real
+  * Email
+3. En el issue que abran, deben explicar las razones por las cuales van a asistir al taller.
+4. Un comite (por definir), votará en su issue por aquellos desarrolladores que los hayan convencido de sus razones.
+5. Los 10 issues que más votos reciban, obtendrán un lugar en el taller. El 25 de julio de 2015 se publicará la lista de los asistentes al taller.
