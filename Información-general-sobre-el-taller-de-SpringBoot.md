@@ -8,11 +8,14 @@ El taller esta pensado para ser impartido en **2 clases**, cada una de 4 horas d
 
 ## Fechas
 
-La clase 1 del taller se realizará el 1º de Agosto de 2015 de las 10:00am a 14:00pm. **Aún no se define la fecha, hora y lugar de la clase 2**.
+* Sesión 1:
+  - 1 de Agosto, de 10 a 14 hrs. en **New Vision Telecomunicaciones** 
+* Sesión 2:
+  - 8 de Agosto de 10 a 14 hrs., **el sitio aún esta por definirse**
 
-## Lugar
+## Acerca de las ubicaciones
 
-Las oficinas de **New Vision Telecomunicaciones** serán la sede para la clase 1, la dirección es: 
+Las oficinas de **New Vision Telecomunicaciones** para la clase 1, se encuentran en:
 
 > Hegel 207, Col. Polanco
 
