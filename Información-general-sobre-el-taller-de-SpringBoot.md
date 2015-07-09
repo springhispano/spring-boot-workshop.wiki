@@ -11,7 +11,7 @@ El taller esta pensado para ser impartido en **2 clases**, cada una de 4 horas d
 * Sesión 1:
   - 1 de Agosto, de 10 a 14 hrs. en **New Vision Telecomunicaciones** 
 * Sesión 2:
-  - 8 de Agosto de 10 a 14 hrs., **el sitio aún esta por definirse**
+  - 8 ó 15 de Agosto de 10 a 14 hrs. (por definir exactamente el día), **el sitio aún esta por definirse**
 
 ## Acerca de las ubicaciones
 
@@ -77,6 +77,7 @@ El comité esta formado por:
 * Domingo Suarez Torres [domix](http://twitter.com/domix)
 * Isaac Ruiz Guerra [rugi](http://twitter.com/rugi)
 * Jose Juan Reyes [neodevelop](http://twitter.com/neodevelop)
+* Rafel Gutierrez [abaddon_gtz](http://twitter.com/abaddon_gtz)
 * Sergio Martinez [superserch](http://twitter.com/superserch)
 
 ### Votos del comité
