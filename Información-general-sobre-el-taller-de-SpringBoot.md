@@ -68,7 +68,7 @@ El comité debe evaluar las siguientes cosas:
 
 * Compromiso del aspirante a asistir al taller (El aspirante debe comunicar su grado de compromiso)
 * Razones del aspirante para tomar el taller.
-* Futuras acciones en beneficio de la para la comunidad una vez terminado el taller.
+* Futuras acciones en beneficio para la comunidad una vez terminado el taller.
 
 ### Miembros del comité
 
