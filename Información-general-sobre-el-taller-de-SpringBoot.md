@@ -11,7 +11,7 @@ El taller esta pensado para ser impartido en **2 clases**, cada una de 4 horas d
 * Sesión 1:
   - 1 de Agosto, de 10 a 14 hrs. en **New Vision Telecomunicaciones** 
 * Sesión 2:
-  - 8 ó 15 de Agosto de 10 a 14 hrs. (por definir exactamente el día), **el sitio aún esta por definirse**
+  - 8 de Agosto, de 10 a 14 hrs. en [**CodeaLab México**](http://www.codea.mx)
 
 ## Acerca de las ubicaciones
 
@@ -20,6 +20,10 @@ Las oficinas de **New Vision Telecomunicaciones** para la clase 1, se encuentran
 > Hegel 207, Col. Polanco
 
 En la página oficial de registro en [EventBrite](https://www.eventbrite.com/e/taller-de-springboot-clase-1-tickets-17686176831) se encuentra todo el detalle de la ubicación y estará actualizada siempre (este wiki page puede ser obsoleto si hay cambios).
+
+Las oficinas de [**CodeaLab México**](http://www.codea.mx) para la clase 2, se encuentran en:
+
+> Av Sonora 84-A, Col. Roma Norte
 
 ## Asistentes
 
